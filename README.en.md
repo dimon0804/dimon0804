@@ -82,8 +82,8 @@ hackathons on a regular basis.
 <!--RECENT:START-->
 <sub>Public repositories I pushed to in the last 30 days</sub>
 
-- [**orbita**](https://github.com/dimon0804/orbita) · 27 days ago<br><sub>Orbita — десктопный клиент прокси и VPN для Windows на ядре sing-box: подписки, VLESS/Reality, Hy…</sub>
-- <sub>plus 4 private repositories</sub>
+- [**orbita**](https://github.com/dimon0804/orbita) · 28 days ago<br><sub>Orbita — десктопный клиент прокси и VPN для Windows на ядре sing-box: подписки, VLESS/Reality, Hy…</sub>
+- <sub>plus 3 private repositories</sub>
 <!--RECENT:END-->
 
 ### Open-source projects

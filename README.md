@@ -81,7 +81,7 @@ Telegram-ботов, интеграции и ИИ-автоматизацию д�
 <!--RECENT:START-->
 <sub>Открытые репозитории, в которые я пушил за последние 30 дней</sub>
 
-- [**orbita**](https://github.com/dimon0804/orbita) · 29 дн. назад<br><sub>Orbita — десктопный клиент прокси и VPN для Windows на ядре sing-box: подписки, VLESS/Reality, Hy…</sub>
+- [**orbita**](https://github.com/dimon0804/orbita) · 30 дн. назад<br><sub>Orbita — десктопный клиент прокси и VPN для Windows на ядре sing-box: подписки, VLESS/Reality, Hy…</sub>
 - <sub>и ещё 3 в закрытых репозиториях</sub>
 <!--RECENT:END-->
 
